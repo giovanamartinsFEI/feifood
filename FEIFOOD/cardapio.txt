@@ -1,0 +1,5 @@
+1,hot-dog,2
+2,refrigerante,5
+3,goma de mascar,12
+4,suco tang,7
+5,amendoim torrado sem sal yoki edicao festa junina,350

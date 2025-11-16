@@ -1,0 +1,5 @@
+giovana,hot-dog;2
+giovana,refrigerante;5
+giovana,hot-dog;2;goma de mascar;12
+123,hot-dog;2;refrigerante;5
+123,hot-dog;2
